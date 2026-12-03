@@ -1,6 +1,17 @@
 ---
-name: api-key-handling
-description: How API keys are stored, encrypted, displayed, logged, and rotated — which platform each one may be sent to, and the places they must never appear.
+name: API Key Handling
+description: "How API keys are stored, encrypted, displayed, logged, and rotated, which platform each one may be sent to, and the places they must never appear."
+tags:
+  - agents/domain
+  - area/security
+related:
+  - "[[schema]]"
+  - "[[openrouter]]"
+  - "[[0002-token-encryption-at-rest]]"
+source-paths:
+  - common/src/main/java/io/github/mcagentsmods/chat/common/security/
+  - common/src/main/java/io/github/mcagentsmods/chat/common/storage/sqlite/
+updated: 2026-12-03
 ---
 
 # API Key Handling
@@ -36,7 +47,7 @@ travels beside it is not protected, only harder to read.
 **Never make it deterministic.** A hash, a salted hash, or a fixed nonce would restore
 `WHERE key_value = ?` and would hand back the property the encryption exists for: a stolen
 database that can answer "are these the same key?" and "is this guess the key?". Lookups scan
-and decrypt instead — see [`../database/schema.md`](../database/schema.md).
+and decrypt instead — see [[schema]].
 
 **What this protects is a file that left the machine** — a backup, a synced folder, a modpack
 bundle, an attachment on a bug report. It is not a defence against a machine an attacker is
@@ -46,13 +57,13 @@ stronger one. The in-game key screen does exactly that, and so should anything e
 mentions it.
 
 The history of this rule — it previously forbade encryption outright — is in
-[`../memory/decisions/token-encryption-at-rest.md`](../memory/decisions/token-encryption-at-rest.md).
+[[0002-token-encryption-at-rest]].
 
 ## A key belongs to one platform
 
 `api_keys.platform` records which API a key opens: `openrouter` for a gateway key, `openai`
 for a key that speaks to OpenAI's own API. It is the `{platform}` half of a model name — see
-`{shared}/rules/model-naming-convention.md`.
+the `model-naming-convention` rule served by `lxagents-agents-base`.
 
 * **A key is only ever offered for its own platform.** Never fall back to another platform's
   key. A gateway key is not valid at a platform's own door; sending it there discloses it to
@@ -115,5 +126,5 @@ Before a change that touches keys lands, check all six:
 
 ## Related
 
-* [`../database/schema.md`](../database/schema.md) — the `api_keys` table.
-* [`../api/openrouter.md`](../api/openrouter.md) — how the key is used on a request.
+* [[schema]] — the `api_keys` table.
+* [[openrouter]] — how the key is used on a request.

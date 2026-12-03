@@ -1,9 +1,12 @@
 ---
-name: memory-task-knowledge-lifecycle
-description: A pack's life on one machine — arriving, being embedded, going stale, and being removed — and why the catalog panel never hides.
+name: "The Life of a Pack on One Machine Task Record"
+description: "A pack's life on one machine — arriving, being embedded, going stale, and being removed — and why the catalog panel never hides."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# The Life of a Pack on One Machine
+# The Life of a Pack on One Machine Task Record
 
 ## What the round started from
 

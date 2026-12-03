@@ -1,10 +1,12 @@
 ---
-name: memory-task-minecraft-26-3
-status: done
-description: Building chat's Fabric and NeoForge jars for both Minecraft 26.2 and 26.3, one Gradle subproject per Minecraft version, on core 0.7.0 and agents 0.3.0, and releasing 0.5.0 with it.
+name: "Minecraft 26.3, Keeping 26.2 Task Record"
+description: "Building chat's Fabric and NeoForge jars for both Minecraft 26.2 and 26.3, one Gradle subproject per Minecraft version, on core 0.7.0 and agents 0.3.0, and releasing 0.5.0 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Minecraft 26.3, keeping 26.2
+# Minecraft 26.3, Keeping 26.2 Task Record
 
 ## 2026-10-13
 

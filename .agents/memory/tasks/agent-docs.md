@@ -47,3 +47,17 @@ Part of a coordinated change with `core` (merged first) and `template` (merged a
 
 Created this record with the confirmed task list. Nothing else changed.
 
+
+### Task 2 — docs/agent-docs
+
+Rebuilt `AGENTS.md` as the entry index and wrote the new `.agents/` layout: `architecture/`,
+`cache/`, `platforms/`, `wallet/`, `build/`, `ci/`, `conventions/`, `documentation/`,
+`database/sqlite-storage.md`, six skills, `state/`, `history/` (a baseline entry and this
+change) and five decision records. Kept `api/openrouter.md`, `database/schema.md`,
+`mcp/host.md` and `security/api-keys.md` at their paths, with new frontmatter and wikilinks;
+replaced their stale references to the agents mod with core. Removed `.agents/index/`,
+`.agents/rules/`, `.agents/wiki/`, `.agents/memory/state/` and `.agents/memory/decisions/`.
+Brought every task record's frontmatter and title to the new rules and listed them in
+`tasks-overview.md`. Repointed the doc comments and build-script comments that named
+`.agents/rules/repository.md`. The release task depends on [[release-logs]] and
+[[project-status]] carrying the version.

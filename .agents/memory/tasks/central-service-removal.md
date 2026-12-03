@@ -1,10 +1,12 @@
 ---
-name: memory-task-central-service-removal
-status: done
-description: Removing the mod's client for the central service at mcagents.mcrealms.space after its repository was deleted — what goes, what stays, and the plan.
+name: "Removing the Central Service Client Task Record"
+description: "Removing the mod's client for the central service at mcagents.mcrealms.space after its repository was deleted — what goes, what stays, and the plan."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Removing the Central Service Client
+# Removing the Central Service Client Task Record
 
 ## 2026-10-11
 
@@ -129,7 +131,7 @@ Three branches stacked on `release/0.0.0` — `chore/central-service-removal-pla
 requests #5 to #7 in one chain of 13 that merges in task order, rebasing the remaining branches onto `master` after each merge.
 
 `release/0.0.0` was later moved forward to the tip of the stack, so it carries this work too;
-see [`service-leftovers.md`](service-leftovers.md).
+see [[service-leftovers]].
 
 The variable named above was later renamed to `MCAGENTS_CHAT_TOKEN_ENCRYPT_KEY`; see
-[`token-env-rename.md`](token-env-rename.md).
+[[token-env-rename]].

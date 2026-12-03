@@ -1,9 +1,12 @@
 ---
-name: memory-task-console-dialogs
-description: Why the console draws its own dialogs, what each sync button is now allowed to do, and the self-inflicted deletion that a browser caught.
+name: "Dialogs, and What a Button is Allowed to Cost Task Record"
+description: "Why the console draws its own dialogs, what each sync button is now allowed to do, and the self-inflicted deletion that a browser caught."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Dialogs, and What a Button Is Allowed to Cost
+# Dialogs, and What a Button is Allowed to Cost Task Record
 
 ## The dialog
 

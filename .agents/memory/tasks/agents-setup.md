@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-agents-setup
-description: Record of the agent instruction system setup for MCAgentsClient — mode, decisions, branch, and what was proposed but not created.
+name: "Agent Instruction Setup Task Record"
+description: "Record of the agent instruction system setup for MCAgentsClient — mode, decisions, branch, and what was proposed but not created."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — Agent Instruction Setup
+# Agent Instruction Setup Task Record
 
 **Status:** complete · **Branch:** `docs/agents-setup` · **Base:** `master`
 

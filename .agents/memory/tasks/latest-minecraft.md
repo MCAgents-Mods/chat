@@ -1,10 +1,12 @@
 ---
-name: memory-task-latest-minecraft
-status: done
-description: Dropping Minecraft 26.2 so chat supports only the latest release (26.3), removing the Minecraft suffix from project and artifact ids, on core 0.8.0 and agents 0.4.0, and releasing 0.7.0.
+name: "Only the Latest Minecraft Version Task Record"
+description: "Dropping Minecraft 26.2 so chat supports only the latest release (26.3), removing the Minecraft suffix from project and artifact ids, on core 0.8.0 and agents 0.4.0, and releasing 0.7.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task: only the latest Minecraft version
+# Only the Latest Minecraft Version Task Record
 
 **Status:** done once the pull requests below merge and Release makes `v0.7.0` with three jars
 
@@ -20,7 +22,7 @@ published first. The plan is `plans/latest-minecraft-only.md` in the project's s
 ## Decisions
 
 - **Only the latest Minecraft release, permanently.** See
-  [`../decisions/minecraft-latest-only.md`](../decisions/minecraft-latest-only.md).
+  [[0001-minecraft-latest-only]].
 - **The per-version layout stays, with 26.3 as its only entry**, so moving to the next release
   renames a folder rather than rewriting the build.
 - **Jar names keep the game's version** (`MCAgentsChatFabric-0.7.0+26.3.jar`); **project and

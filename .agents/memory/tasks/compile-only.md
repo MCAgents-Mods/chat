@@ -1,10 +1,12 @@
 ---
-name: memory-task-compile-only
-status: done
-description: Replacing every implementation dependency with compileOnly (plus a dev-client runtimeOnly line in the unpublished loader modules), so published chat-common no longer asks for sqlite-jdbc, released as a patch.
+name: "CompileOnly Instead of Implementation Task Record"
+description: "Replacing every implementation dependency with compileOnly (plus a dev-client runtimeOnly line in the unpublished loader modules), so published chat-common no longer asks for sqlite-jdbc, released as a patch."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# compileOnly instead of implementation
+# CompileOnly Instead of Implementation Task Record
 
 ## 2026-10-17
 

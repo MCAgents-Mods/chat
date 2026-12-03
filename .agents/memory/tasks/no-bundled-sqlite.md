@@ -1,10 +1,12 @@
 ---
-name: memory-task-no-bundled-sqlite
-status: done
-description: Taking sqlite-jdbc out of the Fabric, NeoForge and Forge mod jars, declaring it compileOnly and dev-client runtimeOnly only, released as a minor version.
+name: "No Bundled Sqlite-jdbc Task Record"
+description: "Taking sqlite-jdbc out of the Fabric, NeoForge and Forge mod jars, declaring it compileOnly and dev-client runtimeOnly only, released as a minor version."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# No bundled sqlite-jdbc
+# No Bundled Sqlite-jdbc Task Record
 
 ## 2026-10-18
 
@@ -13,7 +15,7 @@ large (over 11MB) because `sqlite-jdbc` is being bundled. Remove the `include li
 directive in the Fabric build script. Remove the `jarJar libs.sqlite.jdbc` directive in the
 NeoForge and Forge build scripts. Ensure that `libs.sqlite.jdbc` is only declared using
 `compileOnly` (for compilation) and `runtimeOnly` (so it remains available for the dev client
-environment)." It starts after Task 1's release, 0.13.2 ([`flat-platforms.md`](flat-platforms.md)).
+environment)." It starts after Task 1's release, 0.13.2 ([[flat-platforms]]).
 The plan is `plans/no-bundled-sqlite.md` in the project's shared files; the owner had already
 asked for every branch to be opened as a pull request and rebase-merged in order.
 

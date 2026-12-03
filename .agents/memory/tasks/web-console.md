@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-web-console
-description: Record of the local web console — the shape chosen, the decisions not to relitigate, the bugs a browser found that tests could not, and what is still unproven.
+name: "The Local Web Console Task Record"
+description: "Record of the local web console — the shape chosen, the decisions not to relitigate, the bugs a browser found that tests could not, and what is still unproven."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — The Local Web Console
+# The Local Web Console Task Record
 
 **Status:** complete, unverified in a real client · **Base:** `master`
 
@@ -83,7 +86,7 @@ right and nothing at all about whether the page works.
 
 * **No screen here has run in a real client.** Compile-verified against Minecraft 26.2 only;
   this environment has no display. That includes the console button, the console screen, and
-  the live refresh in `AgentChatScreen#tick`. See [`gui-play-testing.md`](gui-play-testing.md)
+  the live refresh in `AgentChatScreen#tick`. See [[gui-play-testing]]
   for the same mistake made twice before.
 * **The live refresh has never been seen working end to end** — the counter is tested on both
   sides, but game-to-browser-to-game has only been proven in pieces.

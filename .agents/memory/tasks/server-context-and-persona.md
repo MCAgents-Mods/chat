@@ -1,9 +1,12 @@
 ---
-name: memory-task-server-context-and-persona
-description: Telling the agent where the player is, and making AGENTS.md a file the mod writes and the player edits from either interface — the decisions, and what a browser proved that the Java suite could not.
+name: "Server Context and the Persona File Task Record"
+description: "Telling the agent where the player is, and making AGENTS.md a file the mod writes and the player edits from either interface — the decisions, and what a browser proved that the Java suite could not."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Server Context and the Persona File
+# Server Context and the Persona File Task Record
 
 Two features, one branch, delivered together because both cross the same boundary: a value
 that only `platforms/fabric` can know, reaching `common/` through a contract in `api/`.

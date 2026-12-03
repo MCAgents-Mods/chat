@@ -1,10 +1,12 @@
 ---
-name: memory-task-agents-activation-sync
-status: done
-description: Applying the shared set's outstanding consumer actions — why branching-strategy never fired, what AGENTS.md was missing, and what the audit found.
+name: "Agent Activation Sync Task Record"
+description: "Applying the shared set's outstanding consumer actions — why branching-strategy never fired, what AGENTS.md was missing, and what the audit found."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Agent Activation Sync
+# Agent Activation Sync Task Record
 
 ## 2026-08-30
 

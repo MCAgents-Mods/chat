@@ -1,10 +1,12 @@
 ---
-name: memory-task-provider-selectors
-status: done
-description: Two provider selectors in the console — one choosing the platform a pasted key opens, one choosing the platform that answers a question — the plan, the decisions, and what is proven.
+name: "Provider Selectors Task Record"
+description: "Two provider selectors in the console — one choosing the platform a pasted key opens, one choosing the platform that answers a question — the plan, the decisions, and what is proven."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Provider Selectors
+# Provider Selectors Task Record
 
 ## 2026-09-01
 
@@ -25,7 +27,7 @@ meant, and its address does not change. Nothing about the routing rules changes:
 is still called directly only when it has an address and a key, and the gateway is still
 what everything else falls back to. The suggestion lists stay suggestions — a selector that
 became a whitelist would be a regression, because
-[`../../api/openrouter.md`](../../api/openrouter.md) forbids rejecting a model or platform
+[[openrouter]] forbids rejecting a model or platform
 the player named.
 
 ## The task list
@@ -55,11 +57,11 @@ it.
 ### Task 2 — the key provider selector
 
 **The datalist is now a select, which reverses a decision taken eight days ago.**
-[`token-platforms-and-encryption.md`](token-platforms-and-encryption.md) task 6 chose a
+[[token-platforms-and-encryption]] task 6 chose a
 datalist so the box would suggest without becoming a whitelist. The property was right and
 is kept; the control was wrong. A datalist is invisible until you type, so a player who has
 never seen a platform id has nothing to type to reveal one — the same objection
-[`../../design/web-design-system.md`](../../design/web-design-system.md) already had the
+`.agents/design/web-design-system.md` already had the
 model page act on when it dropped its datalist for visible chips.
 
 **"Other…" is what keeps the list from becoming a whitelist.** Choosing it reveals a plain
@@ -118,7 +120,7 @@ written before the route badge was re-read, so for the length of one request the
 the new provider while the badge beside it still described the one just left. The badge is
 painted first now and the note second: they are one sentence, and they land together. That is
 the fourth defect a browser run has caught in this console with the Java suite green —
-[`web-console.md`](web-console.md), [`console-dialogs.md`](console-dialogs.md).
+[[web-console]], [[console-dialogs]].
 
 ## What is proven, and what is not
 
@@ -142,17 +144,17 @@ dialog.
 agent replies without calling anybody, so nothing here proves a request reaches OpenAI or
 anyone else. Nothing has run inside Minecraft: the game screen keeps its own platform box and
 is untouched by this work, and `platforms/fabric/` remains compile-verified only —
-[`gui-play-testing.md`](gui-play-testing.md).
+[[gui-play-testing]].
 
 ### Task 4 — the release
 
 **What was updated, and why each was not optional.**
-[`../../../wiki/information/web-console.md`](../../../wiki/information/web-console.md) — the
+`wiki/information/web-console.md` — the
 page describing both consoles pages: the key page's selector and its "Other…" box, the chat
 page's "Answered by" row with the table of what each choice does to the stored model id, and
 the note on `/model/` that the chat selector writes the same setting rather than a copy of it.
 The changelog — one entry under `0.0.0`, because the version carrier is untouched.
-[`../state/repository-state.md`](../state/repository-state.md) — what is live and what is still
+[[project-status]] — what is live and what is still
 unproven, and the test count, now 526.
 
 **`README.md` and `overview.md` were read and left alone.** Both describe the *in-game* key

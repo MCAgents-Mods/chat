@@ -15,7 +15,7 @@ import java.util.concurrent.CompletableFuture;
  *
  * <p>This is a file on a disk that may be a network share, a spinning platter, or a drive
  * that is busy. Minecraft renders on the client thread, and a read of unknown duration on
- * that thread is a frozen game. See {@code .agents/rules/repository.md}.
+ * that thread is a frozen game. See {@code .agents/architecture/client-thread.md}.
  */
 public interface PersonaStore {
 

@@ -2,7 +2,7 @@
 //
 // This module compiles against the JDK and MCAgents core's API, and nothing else. It must
 // never gain a dependency on Minecraft, on Fabric, or on any third-party library — see
-// .agents/rules/repository.md.
+// .agents/architecture/module-layout.md.
 
 plugins {
     id 'java-library'

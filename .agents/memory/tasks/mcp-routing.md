@@ -1,9 +1,12 @@
 ---
-name: memory-task-mcp-routing
-description: Routing a model's tool call to the server that owns it — the three names that must agree, why a tool failure is never a failed question, and what is proven.
+name: "MCP Routing and Execution Task Record"
+description: "Routing a model's tool call to the server that owns it — the three names that must agree, why a tool failure is never a failed question, and what is proven."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# MCP Routing and Execution
+# MCP Routing and Execution Task Record
 
 ## 2026-08-23
 

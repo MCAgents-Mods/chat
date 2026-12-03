@@ -1,9 +1,12 @@
 ---
-name: memory-task-knowledge-downloads
-description: Per-pack download, where each update check happens, and why embedding is the client's job — decisions not to relitigate, and what is proven versus only compiled.
+name: "Downloads, and Embedding on the Client Task Record"
+description: "Per-pack download, where each update check happens, and why embedding is the client's job — decisions not to relitigate, and what is proven versus only compiled."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Downloads, and Embedding on the Client
+# Downloads, and Embedding on the Client Task Record
 
 ## The question that started it
 

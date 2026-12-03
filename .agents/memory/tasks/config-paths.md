@@ -1,10 +1,12 @@
 ---
-name: memory-task-config-paths
-status: done
-description: Moving every file chat keeps on disk into MCAgents/chat/ — the database, AGENTS.md and the MCP folder — moving a player's old files there on first start, on core 0.14.0, released as 0.15.0.
+name: "Chat's Files in MCAgents/chat/ Task Record"
+description: "Moving every file chat keeps on disk into MCAgents/chat/ — the database, AGENTS.md and the MCP folder — moving a player's old files there on first start, on core 0.14.0, released as 0.15.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Chat's files in MCAgents/chat/
+# Chat's Files in MCAgents/chat/ Task Record
 
 ## 2026-10-22
 

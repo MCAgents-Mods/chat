@@ -1,10 +1,12 @@
 ---
-name: memory-task-forge-platform
-status: done
-description: Adding a Forge platform to chat — a Forge jar for Minecraft 26.2 and 26.3 that nests SQLite as Jar-in-Jar — and the release that ships it.
+name: "Forge Platform Task Record"
+description: "Adding a Forge platform to chat — a Forge jar for Minecraft 26.2 and 26.3 that nests SQLite as Jar-in-Jar — and the release that ships it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Forge platform
+# Forge Platform Task Record
 
 ## 2026-10-13
 

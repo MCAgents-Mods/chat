@@ -1,10 +1,12 @@
 ---
-name: memory-tasks-code-cleanup
-status: done
-description: Splitting chat's two largest mixed-purpose classes — the wallet bridge's HTTP plumbing and the MCP host's watch loop — with no behaviour change, and releasing 0.15.1.
+name: "Code Cleanup and Command Permissions Task Record"
+description: "Splitting chat's two largest mixed-purpose classes — the wallet bridge's HTTP plumbing and the MCP host's watch loop — with no behaviour change, and releasing 0.15.1."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Code cleanup and command permissions
+# Code Cleanup and Command Permissions Task Record
 
 ## 2026-10-30
 

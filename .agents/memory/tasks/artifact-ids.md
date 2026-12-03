@@ -1,10 +1,12 @@
 ---
-name: memory-task-artifact-ids
-status: done
-description: Dropping the repeated mcagents- from every published artifact id, publishing only api, common and shared and never the loader jars, on core 0.9.0 and agents 0.5.0, and releasing 0.8.0 with it.
+name: "Shorter Artifact Ids, Library Modules Only Task Record"
+description: "Dropping the repeated mcagents- from every published artifact id, publishing only api, common and shared and never the loader jars, on core 0.9.0 and agents 0.5.0, and releasing 0.8.0 with it."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Shorter artifact ids, library modules only
+# Shorter Artifact Ids, Library Modules Only Task Record
 
 ## 2026-10-16
 

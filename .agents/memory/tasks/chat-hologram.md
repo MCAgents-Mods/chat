@@ -1,10 +1,12 @@
 ---
-name: memory-task-chat-hologram
-status: done
-description: Removing chat's website and web console button, moving the chat screen onto core's hologram as three panels (Sessions, Conversation, User Prompt), chat's buttons on the agents menu, and the 0.4.0 release.
+name: "Chat Hologram Task Record"
+description: "Removing chat's website and web console button, moving the chat screen onto core's hologram as three panels (Sessions, Conversation, User Prompt), chat's buttons on the agents menu, and the 0.4.0 release."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Chat hologram
+# Chat Hologram Task Record
 
 ## 2026-10-13
 
