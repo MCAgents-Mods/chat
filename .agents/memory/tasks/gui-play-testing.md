@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-gui-play-testing
-description: What running the mod in a real client found that the test suite structurally could not, and the one mistake made twice.
+name: "GUI Defects Found by Play-testing Task Record"
+description: "What running the mod in a real client found that the test suite structurally could not, and the one mistake made twice."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — GUI defects found by play-testing
+# GUI Defects Found by Play-testing Task Record
 
 **Status:** merged · **Branches:** `fix/chat-screen-unreachable`, `fix/gui-usability`,
 `feat/session-management`, `fix/chat-feedback`

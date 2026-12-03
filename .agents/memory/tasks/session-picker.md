@@ -1,10 +1,12 @@
 ---
-name: memory-task-session-picker
-status: done
-description: A Chat Sessions hologram that lists every conversation with NEW CHAT on its nav bar, one chat hologram per conversation with several open at once and the open ones faded in the list, on core 0.11.0, released as a minor.
+name: "Chat Session Picker Task Record"
+description: "A Chat Sessions hologram that lists every conversation with NEW CHAT on its nav bar, one chat hologram per conversation with several open at once and the open ones faded in the list, on core 0.11.0, released as a minor."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Chat session picker
+# Chat Session Picker Task Record
 
 ## 2026-10-17
 

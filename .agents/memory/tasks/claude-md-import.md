@@ -1,10 +1,12 @@
 ---
-name: memory-task-claude-md-import
-status: done
-description: Making Claude Code read this repository's AGENTS.md through an import rather than a copy — the plan, and why the file is one line of content.
+name: "The CLAUDE.md Import Task Record"
+description: "Making Claude Code read this repository's AGENTS.md through an import rather than a copy — the plan, and why the file is one line of content."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# The CLAUDE.md Import
+# The CLAUDE.md Import Task Record
 
 ## 2026-08-30
 

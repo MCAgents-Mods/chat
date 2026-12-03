@@ -1,10 +1,12 @@
 ---
-name: memory-task-service-leftovers
-status: done
-description: Removing the code the central service client left behind, ignoring the plans folder, and moving the release branch back to the tip of the stack.
+name: "Service Leftovers Task Record"
+description: "Removing the code the central service client left behind, ignoring the plans folder, and moving the release branch back to the tip of the stack."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Service Leftovers
+# Service Leftovers Task Record
 
 ## 2026-10-11
 

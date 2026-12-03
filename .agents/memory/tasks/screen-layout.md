@@ -1,9 +1,12 @@
 ---
-name: memory-task-screen-layout
-description: The console screen's colliding text, why constants caused it, and the rule that a screen's arithmetic belongs somewhere a test can reach.
+name: "Screen Layout, and Testing It Without Minecraft Task Record"
+description: "The console screen's colliding text, why constants caused it, and the rule that a screen's arithmetic belongs somewhere a test can reach."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Screen Layout, and Testing It Without Minecraft
+# Screen Layout, and Testing It Without Minecraft Task Record
 
 ## What was wrong
 

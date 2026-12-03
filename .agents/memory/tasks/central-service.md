@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-central-service
-description: Record of the central-service work — the cold-start design, the model default change, the base knowledge pack, and what the live service actually answered.
+name: "Reaching the Central Service Task Record"
+description: "Record of the central-service work — the cold-start design, the model default change, the base knowledge pack, and what the live service actually answered."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — Reaching the Central Service
+# Reaching the Central Service Task Record
 
 **Status:** complete, unverified in a real client · **Base:** `master`
 
@@ -55,7 +58,7 @@ next startup with no client change.
 ## Not proven
 
 * No screen has run in a real client. That now includes the console button, the console
-  screen, and the live refresh — see [`web-console.md`](web-console.md).
+  screen, and the live refresh — see [[web-console]].
 * The rate limiter has been exercised against the test suite and never against a real flood.
 * Nothing has re-embedded a library after a change of embedding model; the warning on
   `/model/` describes a consequence nothing has yet had to handle.

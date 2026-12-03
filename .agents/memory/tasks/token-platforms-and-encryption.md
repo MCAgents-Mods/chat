@@ -1,10 +1,12 @@
 ---
-name: memory-task-token-platforms-and-encryption
-status: done
-description: Platform-aware, encrypted token storage and direct platform routing — the plan, the rule that was set aside, the decisions not to relitigate, and what is proven.
+name: "Tokens, Platforms, and Direct Routes Task Record"
+description: "Platform-aware, encrypted token storage and direct platform routing — the plan, the rule that was set aside, the decisions not to relitigate, and what is proven."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Tokens, Platforms, and Direct Routes
+# Tokens, Platforms, and Direct Routes Task Record
 
 ## 2026-08-30
 
@@ -193,7 +195,7 @@ should not type it twice. The key box is still cleared the moment it is stored.
 **The screen's two methods now place rows from the same two constants.** `init` and the
 render pass each used to compute the list's top independently, which is exactly the
 arithmetic that produced colliding text before —
-[`screen-layout.md`](screen-layout.md).
+[[screen-layout]].
 
 **An address is configured in the console, not in game.** Typing a URL into a Minecraft text
 box is a worse experience than the console's, and the console is one keypress away. The
@@ -234,7 +236,7 @@ that run wrote held three rows, all ciphertext, with their platforms intact.
 assertion is against a stub transport, and the six shipped addresses have never been called.
 No real player's database has been migrated. Nothing has run inside Minecraft: the key
 screen's platform box is compile-verified only, as is everything else in
-`platforms/fabric/` — see [`gui-play-testing.md`](gui-play-testing.md), this repository's own
+`platforms/fabric/` — see [[gui-play-testing]], this repository's own
 record of a green Java suite meaning nothing about the mod loading.
 
 **Deliberately absent.** No way to set a platform's address from the game screen; the console

@@ -1,10 +1,12 @@
 ---
-name: memory-task-release-workflow
-status: done
-description: Adding the Release workflow, which attaches chat's Fabric and NeoForge mod jars to the GitHub release of each v{version} tag, and the 0.4.1 release.
+name: "Release Workflow Task Record"
+description: "Adding the Release workflow, which attaches chat's Fabric and NeoForge mod jars to the GitHub release of each v{version} tag, and the 0.4.1 release."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Release workflow
+# Release Workflow Task Record
 
 ## 2026-10-13
 

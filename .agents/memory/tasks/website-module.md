@@ -1,9 +1,12 @@
 ---
-name: memory-task-website-module
-description: Why the web console became its own Gradle module, where the boundary is, what stayed behind in api/ and common/, and how the move was proven not to have broken the pages.
+name: "The `website/` Module Task Record"
+description: "Why the web console became its own Gradle module, where the boundary is, what stayed behind in api/ and common/, and how the move was proven not to have broken the pages."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# The `website/` Module
+# The `website/` Module Task Record
 
 ## Why it moved
 

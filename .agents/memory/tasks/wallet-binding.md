@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-wallet-binding
-description: Record of the MetaMask wallet binding work — the shape chosen, the decisions not to relitigate, what is proven and what is not.
+name: "MetaMask Wallet Binding Task Record"
+description: "Record of the MetaMask wallet binding work — the shape chosen, the decisions not to relitigate, what is proven and what is not."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — MetaMask Wallet Binding
+# MetaMask Wallet Binding Task Record
 
 **Status:** complete, unverified in a real client · **Base:** the trunk this repository is
 actually developed on
@@ -76,7 +79,7 @@ serves requests. **Do not "simplify" that back into completing the future first.
   the real extension has not happened.
 * **No screen here has been run in a real client.** Compile-verified against Minecraft
   26.2 only; the build environment has no display. This is the mistake recorded twice in
-  [`gui-play-testing.md`](gui-play-testing.md) — do not treat a green build as a working
+  [[gui-play-testing]] — do not treat a green build as a working
   screen.
 * `SystemBrowser` is untested on Windows and macOS; the fallback is the copyable link on
   the connect screen.

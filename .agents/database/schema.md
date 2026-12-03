@@ -1,6 +1,15 @@
 ---
-name: database-schema
-description: The local SQLite schema — what each table is for, the invariants that hold across them, and how a change to it ships.
+name: Local Database Schema
+description: "The local SQLite schema: what each table is for, the invariants that hold across them, and how a change to it ships."
+tags:
+  - agents/domain
+  - area/database
+related:
+  - "[[sqlite-storage]]"
+  - "[[api-keys]]"
+source-paths:
+  - common/src/main/java/io/github/mcagentsmods/chat/common/storage/sqlite/
+updated: 2026-12-03
 ---
 
 # Local Database Schema
@@ -43,7 +52,7 @@ These are not incidental; code depends on each one.
 * **A chat message is one turn by one speaker**, with `role` holding `user`, `assistant`,
   or `system`. It is not a question-and-answer pair. That shape is what lets a stored
   conversation be sent to the model API without being reassembled — see
-  [`../api/openrouter.md`](../api/openrouter.md).
+  [[openrouter]].
 * **`message_index` starts at 1** and is assigned by reading `MAX(message_index) + 1` for
   the session inside the same transaction as the insert.
 * **Appending a message touches its session's `updated_at`.** The session list sorts on
@@ -81,7 +90,7 @@ These are not incidental; code depends on each one.
   older one unable to read the player's wallets.
 * **Wallet tables hold public addresses only.** No private key and no recovery phrase is
   ever stored, accepted, or logged — the same rule as
-  [`../security/api-keys.md`](../security/api-keys.md), and for a stronger reason.
+  [[api-keys]], and for a stronger reason.
 * **`api_keys.key_value` holds the stored form of a key, not the key.** With
   `MCAGENTS_CHAT_TOKEN_ENCRYPT_KEY` set it is an AES-GCM envelope under a fresh nonce,
   so writing one key twice produces two different rows; with it unset it is the key itself.
@@ -136,4 +145,4 @@ These are not incidental; code depends on each one.
 ## What never goes in a log or an error message
 
 An API key value, in any form. `DataAccessException` messages describe what was attempted,
-never what it was attempted with — see [`../security/api-keys.md`](../security/api-keys.md).
+never what it was attempted with — see [[api-keys]].

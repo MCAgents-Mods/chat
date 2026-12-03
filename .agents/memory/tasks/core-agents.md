@@ -1,10 +1,12 @@
 ---
-name: memory-task-core-agents
-status: done
-description: Moving chat onto core alone once the agents mod became part of MCAgents core — tools, the agent and the menu buttons from core's packages, the agents dependency and manifest entries dropped — and releasing it as a minor.
+name: "Chat on Core Alone Task Record"
+description: "Moving chat onto core alone once the agents mod became part of MCAgents core — tools, the agent and the menu buttons from core's packages, the agents dependency and manifest entries dropped — and releasing it as a minor."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Chat on core alone
+# Chat on Core Alone Task Record
 
 ## 2026-10-16
 

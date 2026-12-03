@@ -1,10 +1,12 @@
 ---
-name: memory-task-per-chat-models
-status: done
-description: Each conversation sets its own chat model and embedding model, each with its provider, falling back to core 0.13.0's global model when unset; released as 0.13.0.
+name: "Per-chat Models Task Record"
+description: "Each conversation sets its own chat model and embedding model, each with its provider, falling back to core 0.13.0's global model when unset; released as 0.13.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Per-chat models
+# Per-chat Models Task Record
 
 ## The request
 

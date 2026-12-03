@@ -11,7 +11,7 @@ package io.github.mcagentsmods.chat.common.agent;
  * its own instructions inside it, is discoverable by opening the folder.
  *
  * <p>It is written once and then belongs to the player. Nothing in the mod rewrites it, not
- * on update and not on repair: see {@code .agents/rules/repository.md}.
+ * on update and not on repair: see {@code .agents/architecture/local-data.md}.
  *
  * <h2>It is a prompt, so it reads like one</h2>
  *

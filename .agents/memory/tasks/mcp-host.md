@@ -1,9 +1,12 @@
 ---
-name: memory-task-mcp-host
-description: The mod as an MCP client — the mcps layout, why discovery is split from connection, the qualified-name cap, and what is proven versus only compiled.
+name: "MCP Host Task Record"
+description: "The mod as an MCP client — the mcps layout, why discovery is split from connection, the qualified-name cap, and what is proven versus only compiled."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# MCP Host
+# MCP Host Task Record
 
 ## 2026-08-23
 

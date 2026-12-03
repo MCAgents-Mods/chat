@@ -1,10 +1,12 @@
 ---
-name: memory-task-token-env-rename
-status: done
-description: Renaming the token encryption environment variable from MCAGENTS_CLIENTFABRIC_TOKEN_ENCRYPT_KEY to MCAGENTS_CHAT_TOKEN_ENCRYPT_KEY after the repository move.
+name: "Renaming the Token Encryption Variable Task Record"
+description: "Renaming the token encryption environment variable from MCAGENTS_CLIENTFABRIC_TOKEN_ENCRYPT_KEY to MCAGENTS_CHAT_TOKEN_ENCRYPT_KEY after the repository move."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Renaming the Token Encryption Variable
+# Renaming the Token Encryption Variable Task Record
 
 ## 2026-10-11
 

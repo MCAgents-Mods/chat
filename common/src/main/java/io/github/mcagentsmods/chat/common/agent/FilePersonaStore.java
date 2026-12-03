@@ -110,7 +110,7 @@ public final class FilePersonaStore implements PersonaStore {
      * Writes the starting persona if there is no file yet.
      *
      * <p>Never touches an existing one, whatever is in it — including a file the player has
-     * emptied on purpose. See {@code .agents/rules/repository.md}: this file is the
+     * emptied on purpose. See {@code .agents/architecture/local-data.md}: this file is the
      * player's, and the mod may create it but may not rewrite it.
      */
     private boolean createIfMissing() {

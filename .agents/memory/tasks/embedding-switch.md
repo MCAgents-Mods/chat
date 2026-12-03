@@ -1,9 +1,12 @@
 ---
-name: memory-task-embedding-switch
-description: Knowledge retrieval and the embedding on/off switch — what was missing, the decisions not to relitigate, and what is proven versus only compiled.
+name: "Retrieval and the Embedding Switch Task Record"
+description: "Knowledge retrieval and the embedding on/off switch — what was missing, the decisions not to relitigate, and what is proven versus only compiled."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Retrieval and the Embedding Switch
+# Retrieval and the Embedding Switch Task Record
 
 ## The finding that shaped the task
 

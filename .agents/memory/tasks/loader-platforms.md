@@ -1,10 +1,12 @@
 ---
-name: memory-task-loader-platforms
-status: done
-description: Renaming chat's jars to MCAgentsChat{Module} and its artifact ids to mcagents-chat-{module}, and splitting the mod into platforms/{shared, fabric, neoforge} so it ships a NeoForge jar.
+name: "Loader Platforms Task Record"
+description: "Renaming chat's jars to MCAgentsChat{Module} and its artifact ids to mcagents-chat-{module}, and splitting the mod into platforms/{shared, fabric, neoforge} so it ships a NeoForge jar."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Loader platforms
+# Loader Platforms Task Record
 
 ## 2026-10-11
 

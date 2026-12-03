@@ -1,6 +1,15 @@
 ---
-name: openrouter-integration
-description: How the mod talks to a model provider — the two routes a request can take, request shape, model selection, key rotation, retries, timeouts, and what must never be sent.
+name: Model Provider Integration
+description: "How the mod talks to a model provider: the two routes a request can take, request shape, model selection, key rotation, retries, timeouts, and what must never be sent."
+tags:
+  - agents/domain
+  - area/api
+related:
+  - "[[api-keys]]"
+  - "[[schema]]"
+source-paths:
+  - common/src/main/java/io/github/mcagentsmods/chat/common/agent/
+updated: 2026-12-03
 ---
 
 # Model Provider Integration
@@ -22,7 +31,7 @@ and nowhere else. OpenRouter is one of the choices and the default.
 
 The bare id is sent when the model's platform is the provider, the whole name otherwise.
 Both are built from one stored `{platform}/{model}` name — see
-`{shared}/rules/model-naming-convention.md`, which is why changing the provider changes no
+the `model-naming-convention` rule served by `lxagents-agents-base`, which is why changing the provider changes no
 stored model name. Core's `GlobalModels.routes` resolves the route per request from the
 global model, so a provider added while the game is running needs no restart.
 
@@ -79,11 +88,11 @@ point.
 * Chat completions at `{base}/chat/completions`; embeddings at `{base}/embeddings`, where
   `{base}` is whatever the route resolved to.
 * The key travels in the `Authorization: Bearer …` header, to the platform it was stored for
-  and nowhere else — [`../security/api-keys.md`](../security/api-keys.md).
+  and nowhere else — [[api-keys]].
 * **The stored conversation is the request body.** `chat_messages` holds one row per turn
   with a `role` of `user`, `assistant`, or `system`, which is exactly the array the API
   expects. Mapping is the only step; if you find yourself parsing or reassembling, the
-  storage shape has been broken — see [`../database/schema.md`](../database/schema.md).
+  storage shape has been broken — see [[schema]].
 * The system message is assembled at request time from the player's
   `{minecraft_dir}/MCAgents/chat/AGENTS.md` and the retrieved Knowledge Pack content. It is
   stored with `role = 'system'` only when it should persist in the transcript.
@@ -98,7 +107,7 @@ An exchange with tools is still one request shape, extended:
   reuse.
 * **Every tool name must match `[A-Za-z0-9_-]{1,64}`.** The provider rejects the *entire
   request* over one bad name, naming none of the others. Filter before building the
-  request; never let a bad name reach the wire — [`../mcp/host.md`](../mcp/host.md).
+  request; never let a bad name reach the wire — [[host]].
 * **A schema is passed through as its server wrote it.** Rewriting a third-party schema is
   how a tool ends up described in a way its own server will not accept. A schema that will
   not parse is replaced with an empty object schema rather than made fatal, so one bad tool

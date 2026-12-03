@@ -1,10 +1,12 @@
 ---
-name: memory-task-own-modules
-status: done
-description: Making each loader module declare chat's own submodules with implementation, keeping the loader, Fabric API and core compileOnly, without changing a jar, released as a patch.
+name: "Loader Modules Implement Their Own Submodules Task Record"
+description: "Making each loader module declare chat's own submodules with implementation, keeping the loader, Fabric API and core compileOnly, without changing a jar, released as a patch."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Loader modules implement their own submodules
+# Loader Modules Implement Their Own Submodules Task Record
 
 ## 2026-10-17
 
@@ -17,7 +19,7 @@ for that as well, since it will be provided at runtime." The plan
 template, and the owner had already asked for every branch to be opened as a pull request and
 rebase-merged in order.
 
-**What master looks like.** Since 0.10.1 ([`compile-only.md`](compile-only.md)) the loader
+**What master looks like.** Since 0.10.1 ([[compile-only]]) the loader
 modules declare `chat-api`, `chat-common`, the shared module, Fabric Loader, Fabric API and Forge
 as `compileOnly` with a `runtimeOnly` twin. Core is `compileOnlyApi` in `api/` and `common/` and
 `compileOnly` in `platforms/shared/`; no loader source uses a core class.

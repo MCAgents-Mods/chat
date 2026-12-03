@@ -1,9 +1,12 @@
 ---
-name: memory-task-wallet-accounts
-description: Proving every address in one trip, the account boundary and where it is enforced, the wallets page and screen, and the row-height guess a browser caught.
+name: "Every Wallet, in the Right Account Task Record"
+description: "Proving every address in one trip, the account boundary and where it is enforced, the wallets page and screen, and the row-height guess a browser caught."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Every Wallet, In The Right Account
+# Every Wallet, in the Right Account Task Record
 
 ## What was wrong
 

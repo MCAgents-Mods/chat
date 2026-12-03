@@ -1,9 +1,12 @@
 ---
-name: memory-tasks-openrouter-integration
-description: Record of building the OpenRouter client, prompt caching, model selection, and the cache layer — decisions, and what remains unverified.
+name: "OpenRouter, Caching, and Model Selection Task Record"
+description: "Record of building the OpenRouter client, prompt caching, model selection, and the cache layer — decisions, and what remains unverified."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Task — OpenRouter, caching, and model selection
+# OpenRouter, Caching, and Model Selection Task Record
 
 **Status:** merged · **Branches:** `feat/openrouter`, `feat/prompt-cache`,
 `feat/model-selection`, `feat/cache`, `build/gradle` (dependency scoping)

@@ -1,10 +1,12 @@
 ---
-name: memory-task-game-provider-selector
-status: done
-description: Bringing provider selection into the game GUI — the key screen's platform dropdown, the model screen's provider row, and why the offered list moved into api/.
+name: "Provider Selection in the Game GUI Task Record"
+description: "Bringing provider selection into the game GUI — the key screen's platform dropdown, the model screen's provider row, and why the offered list moved into api/."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Provider Selection in the Game GUI
+# Provider Selection in the Game GUI Task Record
 
 ## 2026-09-01
 
@@ -21,10 +23,10 @@ directly or through the gateway.
 **Detail.** No new concept and no schema change: this is the console's own behaviour, reached
 from the game. The list of platforms worth offering moves into `api/` so both interfaces show
 one list rather than two that drift. Nothing becomes a whitelist —
-[`../../api/openrouter.md`](../../api/openrouter.md) forbids rejecting a platform or a model
+[[openrouter]] forbids rejecting a platform or a model
 the player named, and `EditableDropdown` is already the control that suggests without
 constraining. The in-game address box stays absent: a URL is still configured in the console,
-which [`token-platforms-and-encryption.md`](token-platforms-and-encryption.md) settled and
+which [[token-platforms-and-encryption]] settled and
 this work does not reopen.
 
 ## The task list
@@ -109,7 +111,7 @@ of the two, and worth copying back if that ever disagrees with a request.
 
 **The layout moved into `common.ui.ModelSettingsRows`.** Adding a row made the screen's chain
 of offsets longer, and that chain is exactly what drew a label inside a box twice already —
-[`screen-layout.md`](screen-layout.md). The sums are now a record built on `StackedRows`, with
+[[screen-layout]]. The sums are now a record built on `StackedRows`, with
 five tests that run without Minecraft: every row below the one before it, no label inside its
 field, the switch against the field it switches, the height independent of where the block
 starts, and a short window keeping the heading rather than losing it off the top.
@@ -122,14 +124,14 @@ were.
 
 ### Task 5 — the release
 
-**What was updated.** [`../../../wiki/information/overview.md`](../../../wiki/information/overview.md)
+**What was updated.** `wiki/information/overview.md`
 — the in-game paragraph: the key screen's dropdown, the model screen's provider row, what each
 choice does to the model id, and the route line. `README.md` — the quick start said "the box
 beside it" and now says the dropdown, and the gear now picks the provider as well as the
-models. [`../../../wiki/information/web-console.md`](../../../wiki/information/web-console.md)
+models. `wiki/information/web-console.md`
 — one sentence, so a reader of the console page knows the game has the same row behind the
 gear. The changelog, under `0.0.0`; the version carrier is untouched.
-[`../state/repository-state.md`](../state/repository-state.md) — 533 tests, and the new work
+[[project-status]] — 533 tests, and the new work
 marked compile-verified only.
 
 **`.agents/wiki/context/repository-map.md` was read and left alone.** It describes `common.ui`
@@ -152,7 +154,7 @@ this code rather than about a task that skipped it.
 Nothing here has been clicked: not the key screen's dropdown, not the provider row, not the
 route line, not the layout at any window size. This repository has already been caught twice
 believing a green suite meant a working screen —
-[`gui-play-testing.md`](gui-play-testing.md) — and `runClient` needs a display, which this
+[[gui-play-testing]] — and `runClient` needs a display, which this
 environment has not got. The console halves of the same feature were driven in a browser; the
 game halves have not been driven at all.
 
@@ -164,5 +166,5 @@ opened as pull requests #88 to #92 and merged into `master` in that order.
 
 **The thing to pick up next is a client run.** Everything in this chain is compile-verified and
 nothing in it has been clicked; the caveat is on #92 and in
-[`../state/repository-state.md`](../state/repository-state.md) so that it is not discovered by a
+[[project-status]] so that it is not discovered by a
 player instead.

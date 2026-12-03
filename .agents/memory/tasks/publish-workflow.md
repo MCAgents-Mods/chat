@@ -1,10 +1,12 @@
 ---
-name: memory-task-publish-workflow
-status: done
-description: Adding the GitHub Actions publish workflow to chat — resolving published core from GitHub Packages, publishing all six modules with a v{version} tag, and the 0.2.0 release.
+name: "Publish Workflow Task Record"
+description: "Adding the GitHub Actions publish workflow to chat — resolving published core from GitHub Packages, publishing all six modules with a v{version} tag, and the 0.2.0 release."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Publish workflow
+# Publish Workflow Task Record
 
 ## 2026-10-12
 

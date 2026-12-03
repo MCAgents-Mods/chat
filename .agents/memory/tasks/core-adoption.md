@@ -1,10 +1,12 @@
 ---
-name: memory-task-core-adoption
-status: done
-description: Chat adopting MCAgents-Mods/core — calling core's model client instead of its own, registering its pages into core's web console, the security review, and the 0.1.0 release.
+name: "Adopting Core Task Record"
+description: "Chat adopting MCAgents-Mods/core — calling core's model client instead of its own, registering its pages into core's web console, the security review, and the 0.1.0 release."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Adopting core
+# Adopting Core Task Record
 
 ## 2026-10-11
 

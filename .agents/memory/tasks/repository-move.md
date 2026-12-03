@@ -1,10 +1,12 @@
 ---
-name: memory-task-repository-move
-status: done
-description: Moving the repository to MCAgents-Mods/chat — the new namespace, the MIT license, what was deliberately left alone, and the plan.
+name: "The Repository Move Task Record"
+description: "Moving the repository to MCAgents-Mods/chat — the new namespace, the MIT license, what was deliberately left alone, and the plan."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# The Repository Move
+# The Repository Move Task Record
 
 ## 2026-10-11
 
@@ -152,7 +154,7 @@ Five branches stacked in order — `chore/repository-move-plan`, `refactor/packa
 pull requests #1 to #5 (the release commit rides in #5) in one chain of 13 that merges in task order, rebasing the remaining branches onto `master` after each merge.
 
 `release/0.0.0` was later moved forward to the tip of the stack, so it carries this work too;
-see [`service-leftovers.md`](service-leftovers.md).
+see [[service-leftovers]].
 
 The variable named above was later renamed to `MCAGENTS_CHAT_TOKEN_ENCRYPT_KEY`; see
-[`token-env-rename.md`](token-env-rename.md).
+[[token-env-rename]].

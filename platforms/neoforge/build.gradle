@@ -3,7 +3,7 @@
 // below it carry.
 //
 // This is the only module that may reference NeoForge types. The screens and start-up live
-// in platforms/shared, the logic in common/ — see .agents/rules/repository.md.
+// in platforms/shared, the logic in common/ — see .agents/architecture/module-layout.md.
 
 // Built for the one Minecraft version chat supports, libs.versions.minecraft in the catalog.
 

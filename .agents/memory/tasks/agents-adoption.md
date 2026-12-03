@@ -1,10 +1,12 @@
 ---
-name: memory-task-agents-adoption
-status: done
-description: Moving chat's tool calling onto the agents mod — MCP servers as agents tool categories, the answer through ToolAgent, the Chat button on the agents screen in place of chat's G key, and the 0.3.0 release.
+name: "Agents Adoption Task Record"
+description: "Moving chat's tool calling onto the agents mod — MCP servers as agents tool categories, the answer through ToolAgent, the Chat button on the agents screen in place of chat's G key, and the 0.3.0 release."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Agents adoption
+# Agents Adoption Task Record
 
 ## 2026-10-12
 

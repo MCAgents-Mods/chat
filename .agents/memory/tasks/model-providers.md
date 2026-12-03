@@ -1,10 +1,12 @@
 ---
-name: memory-task-model-providers
-status: done
-description: The Models page calls the provider the player picks at that provider's own address, takes several custom providers, and edits core 0.13.0's global model that every task falls back to; released as 0.12.0.
+name: "Model Providers and the Global Model Task Record"
+description: "The Models page calls the provider the player picks at that provider's own address, takes several custom providers, and edits core 0.13.0's global model that every task falls back to; released as 0.12.0."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Model providers and the global model
+# Model Providers and the Global Model Task Record
 
 ## The request
 

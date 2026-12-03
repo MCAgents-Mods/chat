@@ -1,10 +1,12 @@
 ---
-name: memory-task-flat-platforms
-status: done
-description: Folding each platform module's 26.3 subproject and its {module}.gradle into one platforms/{module}/build.gradle, with no version folder left, released as a patch.
+name: "One Build.gradle Per Platform Module Task Record"
+description: "Folding each platform module's 26.3 subproject and its {module}.gradle into one platforms/{module}/build.gradle, with no version folder left, released as a patch."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# One build.gradle per platform module
+# One Build.gradle Per Platform Module Task Record
 
 ## 2026-10-18
 
@@ -19,7 +21,7 @@ sqlite-jdbc, starts after this release, so the sqlite lines stay as they are her
 `plans/flat-platforms-chat.md` in the project's shared files; the owner had already asked for
 every branch to be opened as a pull request and rebase-merged in order.
 
-**What master looks like.** Since 0.7.0 ([`latest-minecraft.md`](latest-minecraft.md)) each
+**What master looks like.** Since 0.7.0 ([[latest-minecraft]]) each
 platform module is a folder of shared sources with a `26.3/` subproject, whose `build.gradle`
 applies the plugins, then `../{module}.gradle`, then `../../minecraft.gradle`, which takes the
 game version from the folder's name. Only Forge's `pack.mcmeta` lives in a version folder.

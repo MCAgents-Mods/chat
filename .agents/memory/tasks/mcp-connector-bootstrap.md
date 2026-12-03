@@ -1,9 +1,12 @@
 ---
-name: memory-task-mcp-connector-bootstrap
-description: Making the shared-instruction connector survive a session — the committed registration, the ignored checkout, and why the server id is not the repository name.
+name: "MCP Connector Bootstrap Task Record"
+description: "Making the shared-instruction connector survive a session — the committed registration, the ignored checkout, and why the server id is not the repository name."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# MCP Connector Bootstrap
+# MCP Connector Bootstrap Task Record
 
 ## 2026-08-23
 

@@ -1,10 +1,12 @@
 ---
-name: memory-task-hologram-pages
-status: done
-description: Every agents menu page chat adds (Keys, Models, Persona, Wallets) and every dialog they or the chat hologram open, rebuilt as holograms from core 0.12.0's form panel; the flat screens deleted; released as a minor.
+name: "Chat Pages as Holograms Task Record"
+description: "Every agents menu page chat adds (Keys, Models, Persona, Wallets) and every dialog they or the chat hologram open, rebuilt as holograms from core 0.12.0's form panel; the flat screens deleted; released as a minor."
+tags:
+  - agents/history
+  - area/tasks
 ---
 
-# Chat pages as holograms
+# Chat Pages as Holograms Task Record
 
 ## The request
 
