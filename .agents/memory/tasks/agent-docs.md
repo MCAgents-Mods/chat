@@ -9,7 +9,7 @@ date: 2026-12-03
 
 # Agent Docs Restructure Task Record
 
-**Status:** in progress (2026-12-03)
+**Status:** done (2026-12-04), released as 0.15.2
 
 ## The request
 
@@ -37,9 +37,9 @@ The owner asked for the work to proceed without questions, picking the recommend
 
 | # | Title | Branch | Files / areas | PR |
 |---|---|---|---|---|
-| 1 | Task record | `plan/agent-docs` | `.agents/memory/tasks/agent-docs.md` | |
-| 2 | Rebuild the agent docs | `docs/agent-docs` | `AGENTS.md`, `.agents/**`, `README.md`, `wiki/`, doc comments that name removed `.agents/` files | |
-| 3 | Release | `release/0.15.2` | `gradle.properties`, `wiki/logs/0/15/2/`, `.agents/**` state and logs | |
+| 1 | Task record | `plan/agent-docs` | `.agents/memory/tasks/agent-docs.md` | #94 |
+| 2 | Rebuild the agent docs | `docs/agent-docs` | `AGENTS.md`, `.agents/**`, `README.md`, `wiki/`, doc comments that name removed `.agents/` files | #95 |
+| 3 | Release | `release/0.15.2` | `gradle.properties`, `wiki/logs/0/15/2/`, `.agents/**` state and logs | #96 |
 
 Part of a coordinated change with `core` (merged first) and `template` (merged after).
 
@@ -61,3 +61,12 @@ Brought every task record's frontmatter and title to the new rules and listed th
 `tasks-overview.md`. Repointed the doc comments and build-script comments that named
 `.agents/rules/repository.md`. The release task depends on [[release-logs]] and
 [[project-status]] carrying the version.
+
+A follow-up commit on the same branch moved `.agents/build/` and `.agents/skills/build/` to
+`gradle/`, because the repository's `build/` ignore rule had kept their files out.
+
+### Task 3 — release/0.15.2
+
+`project-version` 0.15.2 in `gradle.properties` and `wiki/environments/setup.md`,
+`wiki/logs/0/15/2/CHANGELOG.md` and its row in [[release-logs]], [[project-status]], the PR
+column above, and the history entry [[2026-12-04-release-0-15-2]]. Nothing is left open.

@@ -39,4 +39,4 @@ The owner asked for every repository's agent docs to follow one layout: `AGENTS.
 
 ## Follow-ups
 
-- [ ] Release as 0.15.2, tracked in [[open-work]].
+- [x] Release as 0.15.2: [[2026-12-04-release-0-15-2]].
