@@ -3,13 +3,13 @@ name: Project Status
 description: Current state of chat, including implemented capabilities, what is proven in a real client, build and test health, versions, and the last change.
 tags:
   - agents/state
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Project Status
 
 > [!abstract] Snapshot
-> Chat 0.15.1 is released from `master`, built on core 0.14.0 for Minecraft 26.3 on Fabric, NeoForge and Forge. The chat hologram, every G menu page, chosen and custom providers, and per-chat models have been used in dev clients; the MCP host, the wallet handshake with real MetaMask, and the join-event server context have never run in a real game. The agent docs were rebuilt to the current layout on 2026-12-03.
+> Chat 0.15.2 is released from `master`, built on core 0.14.0 for Minecraft 26.3 on Fabric, NeoForge and Forge. The chat hologram, every G menu page, chosen and custom providers, and per-chat models have been used in dev clients; the MCP host, the wallet handshake with real MetaMask, and the join-event server context have never run in a real game. The agent docs were rebuilt to the current layout on 2026-12-03.
 
 ## Implemented Capabilities
 
@@ -43,11 +43,11 @@ updated: 2026-12-03
 
 ## Versions and Environment
 
-- `project-version` 0.15.1 (`gradle.properties`).
+- `project-version` 0.15.2 (`gradle.properties`).
 - MCAgents core 0.14.0 (`mcagents-core` in `gradle/libs.versions.toml`).
 - Minecraft 26.3, Fabric Loader 0.19.5, Fabric API 0.162.0+26.3, Fabric Loom 1.18.4, NeoForge 26.3.0.76, ModDevGradle 2.0.148, Forge 26.3-66.0.11, ForgeGradle 7.0.40 (`gradle/libs.versions.toml`).
 - Java 25; Gradle 9.7.1 (`gradle/wrapper/gradle-wrapper.properties`).
 
 ## Last Change
 
-- [[2026-12-03-update-agent-docs|2026-12-03 Update Agent Docs]]
+- [[2026-12-04-release-0-15-2|2026-12-04 Release 0.15.2]]

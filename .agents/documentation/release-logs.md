@@ -9,7 +9,7 @@ related:
   - "[[human-docs-map]]"
 source-paths:
   - wiki/logs/
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Release Logs
@@ -26,6 +26,7 @@ Every released version has a directory `wiki/logs/{Major}/{Minor}/{Patch}/` (num
 
 | Version | Directory | Summary |
 |---------|-----------|---------|
+| 0.15.2 | `wiki/logs/0/15/2/` | Documentation only: the agent docs in `AGENTS.md` and `.agents/` follow the new layout; nothing a player sees changes; still on core 0.14.0. |
 | 0.15.1 | `wiki/logs/0/15/1/` | A clean-up with no player-visible change: the wallet bridge's HTTP plumbing (`LoopbackHttp`) and the MCP host's watch loop (`McpConfigWatcher`) are classes of their own; still on core 0.14.0. |
 | 0.15.0 | `wiki/logs/0/15/0/` | Every file chat keeps (`data.db`, `AGENTS.md`, `mcps/`) is in `MCAgents/chat/`, moved there from `MCAgents/` on first start; on core 0.14.0, whose files moved to `MCAgents/core/`. |
 | 0.14.0 | `wiki/logs/0/14/0/` | The mod jars no longer carry `sqlite-jdbc` (about 12.3 MB to about 360 KB); a game without SQLite says chat cannot save anything; Forge's Jar-in-Jar plugin is gone; core stays 0.13.0. |
