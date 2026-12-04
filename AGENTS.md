@@ -44,7 +44,7 @@ updated: 2026-12-03
 
 ## External Integrations
 
-- MCAgents core: `core-api` and `core-common` (`compileOnlyApi`) and `core-client` (`compileOnly`), from a `../core` checkout or GitHub Packages; the `mcagents_core` mod at runtime: [Gradle Build](.agents/build/gradle-build.md).
+- MCAgents core: `core-api` and `core-common` (`compileOnlyApi`) and `core-client` (`compileOnly`), from a `../core` checkout or GitHub Packages; the `mcagents_core` mod at runtime: [Gradle Build](.agents/gradle/gradle-build.md).
 - Model providers (OpenRouter and platform APIs) through core's client: [Model Provider Integration](.agents/api/openrouter.md).
 - External MCP servers cloned by git and run over stdio or HTTP: [MCP Host Rules](.agents/mcp/host.md).
 - MetaMask through a one-shot loopback bridge: [Wallet Handshake](.agents/wallet/wallet-handshake.md).
@@ -73,7 +73,7 @@ updated: 2026-12-03
 
 - [Minecraft 26.x Client API](.agents/platforms/minecraft-client-api.md): renamed client APIs, mappings.
 - [In-Game Entry Points](.agents/platforms/in-game-entry.md): chat's buttons on core's menu.
-- [Gradle Build](.agents/build/gradle-build.md): toolchain, core resolution, jar assembly.
+- [Gradle Build](.agents/gradle/gradle-build.md): toolchain, core resolution, jar assembly.
 - [GitHub Workflows](.agents/ci/github-workflows.md): Publish and Release.
 - [Repository Conventions](.agents/conventions/repository-conventions.md): standing rules.
 - [Git Workflow](.agents/conventions/git-workflow.md): branches, commits, pull requests.
@@ -85,8 +85,8 @@ updated: 2026-12-03
 - [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): at the start and end of every task.
 - [Connect the Shared Instruction Server](.agents/skills/agent-docs/connect-shared-instructions.md): when `lxagents-agents-base` is not listed.
 - [Run a Task Chain](.agents/skills/workflow/run-a-task-chain.md): for every multi-step request.
-- [Build and Test](.agents/skills/build/build-and-test.md): before every pull request.
-- [Run a Dev Client](.agents/skills/build/run-dev-client.md): to check holograms and pages by hand.
+- [Build and Test](.agents/skills/gradle/build-and-test.md): before every pull request.
+- [Run a Dev Client](.agents/skills/gradle/run-dev-client.md): to check holograms and pages by hand.
 - [Release a Version](.agents/skills/release/release-a-version.md): the last task of a chain.
 
 ## State and History

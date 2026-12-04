@@ -32,11 +32,11 @@ Keeps `AGENTS.md` and `.agents/**` accurate, so the next agent can start from th
 | `.agents/security/` | API key handling. |
 | `.agents/wallet/` | The wallet handshake. |
 | `.agents/platforms/` | The Minecraft 26.x client API and the in-game entry points. |
-| `.agents/build/` | The Gradle build. |
+| `.agents/gradle/` | The Gradle build. |
 | `.agents/ci/` | The GitHub workflows. |
 | `.agents/conventions/` | Repository rules and the git workflow. |
 | `.agents/documentation/` | Maps of `wiki/` and the release logs. |
-| `.agents/skills/` | Procedures, one per file, in `agent-docs/`, `build/`, `workflow/`, `release/`. |
+| `.agents/skills/` | Procedures, one per file, in `agent-docs/`, `gradle/`, `workflow/`, `release/`. |
 | `.agents/state/` | `project-status.md`, `open-work.md`, `known-issues.md`: the present only. |
 | `.agents/history/` | `history-index.md` and `{YYYY}/{MM}/{YYYY-MM-DD}-{slug}.md`: append-only. |
 | `.agents/decisions/` | `decisions-index.md` and `{NNNN}-{slug}.md`. |
