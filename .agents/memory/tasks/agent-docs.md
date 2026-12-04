@@ -51,7 +51,7 @@ Created this record with the confirmed task list. Nothing else changed.
 ### Task 2 — docs/agent-docs
 
 Rebuilt `AGENTS.md` as the entry index and wrote the new `.agents/` layout: `architecture/`,
-`cache/`, `platforms/`, `wallet/`, `build/`, `ci/`, `conventions/`, `documentation/`,
+`cache/`, `platforms/`, `wallet/`, `gradle/`, `ci/`, `conventions/`, `documentation/`,
 `database/sqlite-storage.md`, six skills, `state/`, `history/` (a baseline entry and this
 change) and five decision records. Kept `api/openrouter.md`, `database/schema.md`,
 `mcp/host.md` and `security/api-keys.md` at their paths, with new frontmatter and wikilinks;
