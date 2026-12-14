@@ -1,12 +1,11 @@
 ---
-name: Connect the Shared Instruction Server
-description: Clone, install and register the lxagents-agents-base MCP server that serves the owner's shared git and workflow conventions. Use when a session does not list that server.
-tags:
-  - agents/skill
-  - area/agent-docs
-related:
-  - "[[git-workflow]]"
-updated: 2026-12-03
+name: connect-shared-instructions
+description: Clone, install and register the lxagents-agents-base MCP server that serves the owner's shared git and workflow conventions. Use when a session does not list that server. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/agent-docs
+  updated: "2026-12-14"
+  related:
+    - "[[git-workflow]]"
 ---
 
 # Connect the Shared Instruction Server

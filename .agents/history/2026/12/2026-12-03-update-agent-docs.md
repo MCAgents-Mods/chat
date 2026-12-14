@@ -7,7 +7,7 @@ tags:
 date: 2026-12-03
 related:
   - "[[agent-docs]]"
-  - "[[maintain-agent-docs]]"
+  - "[Maintain Agent Docs](../../../skills/maintain-agent-docs/SKILL.md)"
 ---
 
 # 2026-12-03 Update Agent Docs
@@ -26,13 +26,13 @@ The owner asked for every repository's agent docs to follow one layout: `AGENTS.
 
 ## Verification
 
-- Duplicate-name, frontmatter and wikilink checks from [[maintain-agent-docs#Verification]]: clean.
+- Duplicate-name, frontmatter and wikilink checks from [Maintain Agent Docs](../../../skills/maintain-agent-docs/SKILL.md#verification): clean.
 
 ## Agent Docs Updated
 
 - Created: [[module-layout]], [[offline-first]], [[client-thread]], [[local-data]], [[sqlite-storage]], [[content-cache]], [[minecraft-client-api]], [[in-game-entry]], [[wallet-handshake]], [[gradle-build]], [[github-workflows]], [[repository-conventions]], [[git-workflow]], [[human-docs-map]], [[release-logs]].
 - Updated: [[openrouter]], [[schema]], [[host]], [[api-keys]].
-- Created skills: [[maintain-agent-docs]], [[connect-shared-instructions]], [[build-and-test]], [[run-dev-client]], [[run-a-task-chain]], [[release-a-version]].
+- Created skills: [Maintain Agent Docs](../../../skills/maintain-agent-docs/SKILL.md), [Connect the Shared Instruction Server](../../../skills/connect-shared-instructions/SKILL.md), [Build and Test](../../../skills/build-and-test/SKILL.md), [Run a Dev Client](../../../skills/run-dev-client/SKILL.md), [Run a Task Chain](../../../skills/run-a-task-chain/SKILL.md), [Release a Version](../../../skills/release-a-version/SKILL.md).
 - Created state: [[project-status]], [[open-work]], [[known-issues]].
 - Created decisions: [[0001-minecraft-latest-only]], [[0002-token-encryption-at-rest]], [[0003-mod-files-under-mcagents-dir]], [[0004-sqlite-not-bundled]], [[0005-built-on-core-alone]], [[decisions-index]].
 - Created: [[history-index]], [[2026-12-03-repository-baseline]], [[tasks-overview]].

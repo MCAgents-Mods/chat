@@ -52,7 +52,7 @@ other rule here.
   where a server's credentials sit.
 * Not to be confused with this repository's own `./mcps/`, which holds servers for the
   agent working on **this source tree**. The path shape is deliberately the same and the
-  two never mix; see the table in [[connect-shared-instructions#Two MCP Trees]].
+  two never mix; see the table in [Connect the Shared Instruction Server](../skills/connect-shared-instructions/SKILL.md#two-mcp-trees).
 
 ## Path validation is doubled, and stays doubled
 

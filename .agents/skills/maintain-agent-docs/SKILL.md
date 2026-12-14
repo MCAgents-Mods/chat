@@ -1,14 +1,13 @@
 ---
-name: Maintain Agent Docs
-description: How chat's AGENTS.md and .agents/ are organized and the steps that keep them current. Use at the start and end of every task that changes the repository.
-tags:
-  - agents/skill
-  - area/agent-docs
-related:
-  - "[[run-a-task-chain]]"
-  - "[[history-index]]"
-  - "[[decisions-index]]"
-updated: 2026-12-03
+name: maintain-agent-docs
+description: How chat's AGENTS.md and .agents/ are organized and the steps that keep them current. Use at the start and end of every task that changes the repository. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/agent-docs
+  updated: "2026-12-14"
+  related:
+    - "[Run a Task Chain](../run-a-task-chain/SKILL.md)"
+    - "[[history-index]]"
+    - "[[decisions-index]]"
 ---
 
 # Maintain Agent Docs
@@ -36,7 +35,7 @@ Keeps `AGENTS.md` and `.agents/**` accurate, so the next agent can start from th
 | `.agents/ci/` | The GitHub workflows. |
 | `.agents/conventions/` | Repository rules and the git workflow. |
 | `.agents/documentation/` | Maps of `wiki/` and the release logs. |
-| `.agents/skills/` | Procedures, one per file, in `agent-docs/`, `gradle/`, `workflow/`, `release/`. |
+| `.agents/skills/` | One folder per procedure, `{skill-name}/SKILL.md`, with no group folders. |
 | `.agents/state/` | `project-status.md`, `open-work.md`, `known-issues.md`: the present only. |
 | `.agents/history/` | `history-index.md` and `{YYYY}/{MM}/{YYYY-MM-DD}-{slug}.md`: append-only. |
 | `.agents/decisions/` | `decisions-index.md` and `{NNNN}-{slug}.md`. |
@@ -45,14 +44,14 @@ Keeps `AGENTS.md` and `.agents/**` accurate, so the next agent can start from th
 
 ## Naming and Links
 
-- File names are lowercase kebab-case `.md` and unique across `.agents/`. History: `{YYYY-MM-DD}-{slug}.md`. Decisions: `{NNNN}-{slug}.md`, never reusing a number.
+- File names are lowercase kebab-case `.md` and unique across `.agents/`, except `SKILL.md`, which every skill folder carries. History: `{YYYY-MM-DD}-{slug}.md`. Decisions: `{NNNN}-{slug}.md`, never reusing a number.
 - Inside `.agents/`, link with wikilinks by file name: `[[file-name]]`, `[[file-name#Heading]]`, `[[file-name#^block-id]]`. Escape the pipe inside tables: `[[file-name\|Text]]`.
-- `AGENTS.md` uses relative Markdown links only.
+- `AGENTS.md` and every link to a skill use relative Markdown links only: a wikilink by file name cannot name a `SKILL.md`.
 - Refer to source files by repository path in inline code, never by wikilink.
 
 ## Frontmatter
 
-Every file starts on line 1 with YAML: `name` (Title Case title) then `description` (one or two sentences). Optional keys: `tags`, `aliases`, `related` (quoted wikilinks), `updated`, `date`, `status`, `source-paths`. Exactly one type tag: `agents/entry`, `agents/overview`, `agents/domain`, `agents/skill`, `agents/state`, `agents/history` or `agents/decision`. Dates come from `date +%F`.
+Every file starts on line 1 with YAML. A skill's `SKILL.md` carries `name` (equal to its folder name), `description` and `metadata` (`tags`, `related`, `updated`) as the repository-skills skill sets out. Any other file: `name` (Title Case title) then `description` (one or two sentences). Optional keys: `tags`, `aliases`, `related` (quoted wikilinks), `updated`, `date`, `status`, `source-paths`. Exactly one type tag: `agents/entry`, `agents/overview`, `agents/domain`, `agents/skill`, `agents/state`, `agents/history` or `agents/decision`. Dates come from `date +%F`.
 
 ## Steps
 
@@ -68,7 +67,7 @@ Every file starts on line 1 with YAML: `name` (Title Case title) then `descripti
 
 ```bash
 # Duplicate file names (must print nothing)
-find .agents -name '*.md' -not -path '.agents/plans/*' -exec basename {} \; | sort | uniq -d
+find .agents -name '*.md' -not -path '.agents/plans/*' -not -name SKILL.md -exec basename {} \; | sort | uniq -d
 # Files without frontmatter on line 1 (must print nothing)
 for f in AGENTS.md $(find .agents -name '*.md' -not -path '.agents/plans/*'); do head -n1 "$f" | grep -qx -- '---' || echo "$f"; done
 # Wikilink targets, to compare with file names
@@ -77,4 +76,4 @@ grep -rhoE '\[\[[^]|#\\]+' .agents | sed 's/\[\[//' | sort -u
 
 ## Related
 
-- [[run-a-task-chain|Run a Task Chain]]
+- [Run a Task Chain](../run-a-task-chain/SKILL.md)
