@@ -1,14 +1,13 @@
 ---
-name: Release a Version
-description: Cut a chat release as the last task of a chain, bumping project-version, writing the changelog, and closing the task record. Use only after the owner approved the version.
-tags:
-  - agents/skill
-  - area/release
-related:
-  - "[[github-workflows]]"
-  - "[[release-logs]]"
-  - "[[run-a-task-chain]]"
-updated: 2026-12-03
+name: release-a-version
+description: Cut a chat release as the last task of a chain, bumping project-version, writing the changelog, and closing the task record. Use only after the owner approved the version. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/release
+  updated: "2026-12-14"
+  related:
+    - "[[github-workflows]]"
+    - "[[release-logs]]"
+    - "[Run a Task Chain](../run-a-task-chain/SKILL.md)"
 ---
 
 # Release a Version
@@ -36,7 +35,7 @@ Produces one `chore(release): {version}` commit on `release/{version}` that, onc
 4. Add the version's row to the top of [[release-logs]].
 5. Update every place that states the current version: `wiki/environments/setup.md` and [[project-status]]. Name the core version the release is built on in the changelog.
 6. Close the task record in `.agents/memory/tasks/{slug}.md`: fill the `PR` column, add the release task's entry, set the status to done.
-7. Write the history entry and update the state files per [[maintain-agent-docs]].
+7. Write the history entry and update the state files per [Maintain Agent Docs](../maintain-agent-docs/SKILL.md).
 8. Commit:
    ```bash
    git commit -m "chore(release): {version}"

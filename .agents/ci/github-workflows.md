@@ -5,7 +5,7 @@ tags:
   - agents/domain
   - area/ci
 related:
-  - "[[release-a-version]]"
+  - "[Release a Version](../skills/release-a-version/SKILL.md)"
 source-paths:
   - .github/workflows/
 updated: 2026-12-03
@@ -30,4 +30,4 @@ Two workflows run on `master`. Nothing runs on a pull request.
 
 ## Related
 
-- [[release-a-version|Release a Version]]
+- [Release a Version](../skills/release-a-version/SKILL.md)

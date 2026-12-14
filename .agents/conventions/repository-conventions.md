@@ -6,7 +6,7 @@ tags:
   - area/conventions
 related:
   - "[[git-workflow]]"
-  - "[[maintain-agent-docs]]"
+  - "[Maintain Agent Docs](../skills/maintain-agent-docs/SKILL.md)"
 source-paths:
   - gradle.properties
   - LICENSE

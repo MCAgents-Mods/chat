@@ -5,14 +5,14 @@ tags:
   - agents/domain
   - area/conventions
 related:
-  - "[[run-a-task-chain]]"
+  - "[Run a Task Chain](../skills/run-a-task-chain/SKILL.md)"
   - "[[repository-conventions]]"
 updated: 2026-12-03
 ---
 
 # Git Workflow
 
-Chat follows the owner's shared git conventions. The full text is served by the `lxagents-agents-base` MCP server (see [[connect-shared-instructions]]); this file states how they apply here.
+Chat follows the owner's shared git conventions. The full text is served by the `lxagents-agents-base` MCP server (see [Connect the Shared Instruction Server](../skills/connect-shared-instructions/SKILL.md)); this file states how they apply here.
 
 ## Branches
 
@@ -39,4 +39,4 @@ Chat follows the owner's shared git conventions. The full text is served by the 
 
 ## Related
 
-- [[run-a-task-chain|Run a Task Chain]]: the full procedure.
+- [Run a Task Chain](../skills/run-a-task-chain/SKILL.md): the full procedure.

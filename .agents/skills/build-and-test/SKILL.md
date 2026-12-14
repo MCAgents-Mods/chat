@@ -1,13 +1,12 @@
 ---
-name: Build and Test
-description: Build chat and run its test suite. Use before every pull request, since nothing runs tests on a pull request.
-tags:
-  - agents/skill
-  - area/build
-related:
-  - "[[gradle-build]]"
-  - "[[github-workflows]]"
-updated: 2026-12-03
+name: build-and-test
+description: Build chat and run its test suite. Use before every pull request, since nothing runs tests on a pull request. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/build
+  updated: "2026-12-14"
+  related:
+    - "[[gradle-build]]"
+    - "[[github-workflows]]"
 ---
 
 # Build and Test
@@ -54,4 +53,4 @@ Produces the mod jars and a passing test run. Tests live in `common/`, where the
 
 ## Related
 
-- [[run-dev-client|Run a Dev Client]]
+- [Run a Dev Client](../run-dev-client/SKILL.md)

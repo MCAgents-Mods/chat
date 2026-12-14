@@ -5,7 +5,7 @@ tags:
   - agents/domain
   - area/build
 related:
-  - "[[build-and-test]]"
+  - "[Build and Test](../skills/build-and-test/SKILL.md)"
   - "[[module-layout]]"
   - "[[0004-sqlite-not-bundled]]"
 source-paths:
@@ -60,5 +60,5 @@ The build runs on Gradle 9.7.1 through the committed wrapper and compiles for Ja
 
 ## Related
 
-- [[build-and-test|Build and Test]]
+- [Build and Test](../skills/build-and-test/SKILL.md)
 - [[minecraft-client-api|Minecraft 26.x Client API]]: mappings and `remapJar`.

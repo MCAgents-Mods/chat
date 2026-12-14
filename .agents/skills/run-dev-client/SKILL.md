@@ -1,13 +1,12 @@
 ---
-name: Run a Dev Client
-description: Start a Minecraft development client with chat and core loaded for Fabric, NeoForge or Forge. Use to check holograms, pages or a full exchange by hand.
-tags:
-  - agents/skill
-  - area/build
-related:
-  - "[[in-game-entry]]"
-  - "[[minecraft-client-api]]"
-updated: 2026-12-03
+name: run-dev-client
+description: Start a Minecraft development client with chat and core loaded for Fabric, NeoForge or Forge. Use to check holograms, pages or a full exchange by hand. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/build
+  updated: "2026-12-14"
+  related:
+    - "[[in-game-entry]]"
+    - "[[minecraft-client-api]]"
 ---
 
 # Run a Dev Client
@@ -41,4 +40,4 @@ Starts Minecraft with chat loaded, for checks no test can make.
 
 ## Related
 
-- [[build-and-test|Build and Test]]
+- [Build and Test](../build-and-test/SKILL.md)
